@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "598523475124",
+    "project_id": "shale-namma-pride-53ab4",
+    "storage_bucket": "shale-namma-pride-53ab4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:598523475124:android:f29237fc125d1ac1fe13e1",
+        "android_client_info": {
+          "package_name": "com.example.shalenammapride"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDdVW9T2O6J7H1Ty3lkDfHsHT5eBXheVH4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

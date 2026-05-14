@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ಶಾಲೆ ನಮ್ಮ ಹೆಮ್ಮೆ</string>
+    <string name="daily_meal">ದೈನಂದಿನ ಊಟ</string>
+    <string name="facility_tour">ಶಾಲಾ ಪ್ರವಾಸ</string>
+    <string name="student_stars">ವಿದ್ಯಾರ್ಥಿ ಸಾಧಕರು</string>
+    <string name="feedback">ಅಭಿಪ್ರಾಯ</string>
+</resources>
